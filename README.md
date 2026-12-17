@@ -22,32 +22,32 @@
 <p align="center">
   <code>languages/</code><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,rust&theme=dark"/>
-    <img src="https://skillicons.dev/icons?i=py,ts,js,rust&theme=light" alt="Python, TypeScript, JavaScript, Rust"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Crust&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Crust&theme=light" alt="Python, TypeScript, JavaScript, Rust"/>
   </picture>
 </p>
 
 <p align="center">
   <code>frontend/</code><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs&theme=dark"/>
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs&theme=light" alt="React, Next.js, Tailwind CSS, Three.js"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cthreejs&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cthreejs&theme=light" alt="React, Next.js, Tailwind CSS, Three.js"/>
   </picture>
 </p>
 
 <p align="center">
   <code>backend/</code><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,postgres,mongodb&theme=dark"/>
-    <img src="https://skillicons.dev/icons?i=fastapi,postgres,mongodb&theme=light" alt="FastAPI, PostgreSQL, MongoDB"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Cmongodb&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=fastapi%2Cpostgres%2Cmongodb&theme=light" alt="FastAPI, PostgreSQL, MongoDB"/>
   </picture>
 </p>
 
 <p align="center">
   <code>devops/</code><br/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,aws,githubactions,linux&theme=dark"/>
-    <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,linux&theme=light" alt="Docker, AWS, GitHub Actions, Linux"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Caws%2Cgithubactions%2Clinux&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=docker%2Caws%2Cgithubactions%2Clinux&theme=light" alt="Docker, AWS, GitHub Actions, Linux"/>
   </picture>
 </p>
 
